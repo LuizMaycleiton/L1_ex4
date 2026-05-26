@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista 1 Exercício 4</title>
+</head>
+<body>
+
+    <h1>Média</h1>
+    
+    <form action="/classificar" method="post">
+        <label for="nota">Digite sua nota:</label> <br>
+        <input type="text" name="nota" id="nota" value="<%= valores.nota %>"> <br>
+        <button type="submit">classificar</button>
+     </form>
+
+    <% 
+     if(resultado){
+        // com dados de retorno
+        %>
+        <h2>conceito: <%= resultado.conceito %></h2>
+        <%
+
+     }else{
+        //sem dados de retorno
+        %>
+            <h2>Não temos retorno</h2>
+        <%
+     }
+    %>
+
+
+</body>
+</html>
